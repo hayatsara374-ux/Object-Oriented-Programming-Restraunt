@@ -1,0 +1,5 @@
+1 Eggs,8 70
+2 Salad,30 102
+3 Burger spicy,9.99 90
+4 Omlette,9.99 20
+5 Veg,9.99 30

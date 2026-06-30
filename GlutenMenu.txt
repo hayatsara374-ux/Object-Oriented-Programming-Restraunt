@@ -1,0 +1,6 @@
+1 gluten free item,9.99 8
+2 gluten egg,9 4
+3 Pepsi Cola,2.33 9
+4 Gluten-Free Egg,9.89 30
+5 Burger,9.99 90
+6 item name,9 90

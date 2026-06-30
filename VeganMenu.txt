@@ -1,0 +1,3 @@
+1 Vegan pasta,9.99 10
+2 Onions,9.88 20
+3 half fry,9 80

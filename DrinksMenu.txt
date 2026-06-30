@@ -1,0 +1,6 @@
+1 Pepsi Cola,2.99 7
+2 Sting,3.99 10
+3 Fanta,9.99 10
+4 Juice,9.99 30
+5 Pepsi,9.99 80
+6 flora,9.99 10

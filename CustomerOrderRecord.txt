@@ -1,0 +1,156 @@
+Customer ID: 1
+Ordered Items:
+	Veg salad x 1 - $99.9
+Total Spending: $99.9
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Veg salad x 1 - $99.9
+Total Spending: $99.9
+---------------------------------
+Customer ID: C0002
+Ordered Items:
+	Veg salad x 1 - $99.9
+Total Spending: $99.9
+---------------------------------
+Customer ID: C0003
+Ordered Items:
+	Vegetable Salt x 3 - $29.67
+Total Spending: $29.67
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Vegetable Burger x 10 - $99.9
+Total Spending: $99.9
+---------------------------------
+Customer ID: C0002
+Ordered Items:
+	Veg salad x 3 - $299.7
+Total Spending: $299.7
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Vegetable Burger x 2 - $19.98
+Total Spending: $19.98
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Veg salad x 2 - $199.8
+Total Spending: $199.8
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Veg salad x 1 - $99.9
+Total Spending: $95.9
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Vegetable Burger x 1 - $9.99
+Total Spending: $9.99
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Special soup x 1 - $9.99
+Total Spending: $5.99
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	jasd x 7 - $161
+Total Spending: $154
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Veg salad x 3 - $299.7
+Total Spending: $287.7
+---------------------------------
+Customer ID: C0002
+Ordered Items:
+	Veg salad x 3 - $299.7
+	jasd x 2 - $46
+Total Spending: $315.7
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Veg salad x 1 - $99.9
+Total Spending: $80.9
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Special soup x 1 - $9.99
+Total Spending: $-9.01
+---------------------------------
+Customer ID: C0005
+Ordered Items:
+	Pepsi Cola x 1 - $2.99
+Total Spending: $-16.01
+---------------------------------
+
+Customer ID: C0005
+Ordered Items:
+	gluten free item x 1 - $9.99
+Total Spending: $-9.01
+---------------------------------
+
+Customer ID: C0005
+Ordered Items:
+	gluten free item x 1 - $9.99
+Total Spending: $-9.01
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Special soup x 2 - $19.98
+Total Spending: $0.98
+---------------------------------
+Customer ID: C0004
+Ordered Items:
+	gluten egg x 3 - $27
+Total Spending: $8
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Vegan egg x 1 - $9.99
+	Vegan pasta x 5 - $49.95
+Total Spending: $39.94
+---------------------------------
+Customer ID: C0006
+Ordered Items:
+	Veg salad x 1 - $99.9
+Total Spending: $78.9
+---------------------------------
+Customer ID: C0006
+Ordered Items:
+	nions x 10 - $98.8
+Total Spending: $76.8
+---------------------------------
+Customer ID: C0005
+Ordered Items:
+	Pepsi cola x 20 - $64
+Total Spending: $41
+---------------------------------
+Customer ID: C0006
+Ordered Items:
+	Pepsi cola x 20 - $64
+	Pepsi cola x 10 - $32
+Total Spending: $49
+---------------------------------
+Customer ID: C0006
+Ordered Items:
+	gluten egg x 3 - $27
+	Pepsi Cola x 1 - $2.33
+Total Spending: $5.33
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Eggs x 10 - $80
+Total Spending: $55
+---------------------------------
+Customer ID: C0004
+Ordered Items:
+	Pepsi Cola x 2 - $5.98
+Total Spending: $-19.02
+---------------------------------
+Customer ID: C0001
+Ordered Items:
+	Burger x 20 - $199.8
+Total Spending: $171.8
+---------------------------------

@@ -1,0 +1,6 @@
+1 C0001 Hasham 9897987 Vegetarian 18
+2 C0002 rehan 2311 Vegetarian 6
+3 C0003 khan 3402 Gluten-Free 0
+4 C0004 Salar 1302 Vegan 0
+5 C0005 Farhan 321 Vegan 1
+6 C0006 shanawar 8080 Vegan 3
